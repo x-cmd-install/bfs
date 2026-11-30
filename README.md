@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 4 | 0 | 0 | 0 | 31 |
-| last60d | 2026-09-30 | 3 | 9 | 0 | 1 | 0 | 68 |
-| 90d | 2026-08-31 | 3 | 11 | 0 | 1 | 0 | 70 |
-| last180d | 2026-06-02 | 5 | 21 | 0 | 2 | 0 | 97 |
-| 360d | 2025-12-04 | 7 | 39 | 0 | 9 | 0 | 151 |
-| last720d | 2024-12-09 | 12 | 55 | 1 | 13 | 4 | 352 |
+| 30d | 2026-10-31 | 2 | 4 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-01 | 3 | 9 | 0 | 1 | 0 | 68 |
+| 90d | 2026-09-01 | 3 | 11 | 0 | 1 | 0 | 70 |
+| last180d | 2026-06-03 | 5 | 19 | 0 | 2 | 0 | 97 |
+| 360d | 2025-12-05 | 7 | 39 | 0 | 9 | 0 | 151 |
+| last720d | 2024-12-10 | 12 | 55 | 1 | 13 | 4 | 351 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for bfs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:39:19Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:42:15Z._

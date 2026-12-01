@@ -30,9 +30,9 @@ x install bfs
 
 评分最低的几项:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -52,18 +52,18 @@ x install bfs
 
 ## 累计统计
 
-- **发布数**: 75 · **已合并 PR**: 103 · **开放 PR**: 1 · **已关闭 issue**: 95 · **开放 issue**: 9 · **提交数**: 2373
+- **发布数**: 75 · **已合并 PR**: 103 · **开放 PR**: 3 · **已关闭 issue**: 95 · **开放 issue**: 9 · **提交数**: 2373
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 4 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-01 | 3 | 9 | 0 | 1 | 0 | 68 |
-| 90d | 2026-09-01 | 3 | 11 | 0 | 1 | 0 | 70 |
-| last180d | 2026-06-03 | 5 | 19 | 0 | 2 | 0 | 97 |
-| 360d | 2025-12-05 | 7 | 39 | 0 | 9 | 0 | 151 |
-| last720d | 2024-12-10 | 12 | 55 | 1 | 13 | 4 | 351 |
+| 30d | 2026-11-01 | 2 | 4 | 2 | 0 | 0 | 31 |
+| last60d | 2026-10-02 | 3 | 9 | 2 | 1 | 0 | 68 |
+| 90d | 2026-09-02 | 3 | 11 | 2 | 1 | 0 | 70 |
+| last180d | 2026-06-04 | 5 | 19 | 2 | 2 | 0 | 97 |
+| 360d | 2025-12-06 | 7 | 39 | 2 | 9 | 0 | 151 |
+| last720d | 2024-12-11 | 12 | 55 | 3 | 13 | 4 | 350 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ bfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:42:16Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:55:46Z._

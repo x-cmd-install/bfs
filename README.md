@@ -30,9 +30,9 @@ Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 103 · **Open PRs**: 1 · **Closed issues**: 95 · **Open issues**: 9 · **Commits**: 2373
+- **Releases**: 75 · **Merged PRs**: 103 · **Open PRs**: 3 · **Closed issues**: 95 · **Open issues**: 9 · **Commits**: 2373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 4 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-01 | 3 | 9 | 0 | 1 | 0 | 68 |
-| 90d | 2026-09-01 | 3 | 11 | 0 | 1 | 0 | 70 |
-| last180d | 2026-06-03 | 5 | 19 | 0 | 2 | 0 | 97 |
-| 360d | 2025-12-05 | 7 | 39 | 0 | 9 | 0 | 151 |
-| last720d | 2024-12-10 | 12 | 55 | 1 | 13 | 4 | 351 |
+| 30d | 2026-11-01 | 2 | 4 | 2 | 0 | 0 | 31 |
+| last60d | 2026-10-02 | 3 | 9 | 2 | 1 | 0 | 68 |
+| 90d | 2026-09-02 | 3 | 11 | 2 | 1 | 0 | 70 |
+| last180d | 2026-06-04 | 5 | 19 | 2 | 2 | 0 | 97 |
+| 360d | 2025-12-06 | 7 | 39 | 2 | 9 | 0 | 151 |
+| last720d | 2024-12-11 | 12 | 55 | 3 | 13 | 4 | 350 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for bfs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:42:15Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:55:45Z._

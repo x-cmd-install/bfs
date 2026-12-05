@@ -48,22 +48,22 @@ x install bfs
 
 ## 流行度
 
-- **Star**: 1,287 · **Fork**: 44 · **开放 issue**: 104 · **贡献者**: 25
+- **Star**: 1,287 · **Fork**: 44 · **开放 issue**: 105 · **贡献者**: 25
 
 ## 累计统计
 
-- **发布数**: 75 · **已合并 PR**: 103 · **开放 PR**: 3 · **已关闭 issue**: 95 · **开放 issue**: 9 · **提交数**: 2373
+- **发布数**: 75 · **已合并 PR**: 103 · **开放 PR**: 3 · **已关闭 issue**: 95 · **开放 issue**: 10 · **提交数**: 2373
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 3 | 2 | 0 | 0 | 31 |
-| last60d | 2026-10-05 | 3 | 9 | 2 | 1 | 0 | 68 |
-| 90d | 2026-09-05 | 3 | 11 | 2 | 1 | 0 | 70 |
-| last180d | 2026-06-07 | 5 | 19 | 2 | 2 | 0 | 97 |
-| 360d | 2025-12-09 | 7 | 38 | 2 | 9 | 0 | 151 |
-| last720d | 2024-12-14 | 12 | 55 | 3 | 13 | 4 | 350 |
+| 30d | 2026-11-05 | 2 | 3 | 2 | 0 | 1 | 31 |
+| last60d | 2026-10-06 | 3 | 9 | 2 | 1 | 1 | 68 |
+| 90d | 2026-09-06 | 3 | 11 | 2 | 1 | 1 | 70 |
+| last180d | 2026-06-08 | 5 | 17 | 2 | 2 | 1 | 97 |
+| 360d | 2025-12-10 | 7 | 38 | 2 | 9 | 1 | 151 |
+| last720d | 2024-12-15 | 12 | 55 | 3 | 13 | 5 | 350 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install bfs
 |------|-----:|----------|
 | [bfs-4.1.7.tar.gz](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz) | 304.5 KiB | `native/unknown` |
 | [bfs-4.1.7.tar.gz.sig](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz.sig) | 294 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bfs) 上共有 **122** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**87** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.1.7` | ✅ latest |
+| Debian 14 | `4.1.7` | ✅ latest |
+| Debian 13 | `4.0.6` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.2` | ⚠️ outdated |
+| Arch | `4.1.7` | ✅ latest |
+| Homebrew | `4.1.7` | ✅ latest |
+| Fedora rawhide | `4.1.2` | ⚠️ outdated |
+| Nix unstable | `4.1.4` | ⚠️ outdated |
+| Void | `4.1.4` | ⚠️ outdated |
+| Alpine edge | `4.1.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.1.3` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ bfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:27:25Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:27:13Z._

@@ -30,9 +30,9 @@ x install bfs
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (-1/10) — No tokens found
 - **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install bfs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 2 | 0 | 1 | 8 |
-| last60d | 2026-10-14 | 3 | 6 | 2 | 1 | 1 | 65 |
-| 90d | 2026-09-14 | 3 | 11 | 2 | 1 | 1 | 70 |
-| last180d | 2026-06-16 | 5 | 17 | 2 | 1 | 1 | 90 |
-| 360d | 2025-12-18 | 7 | 34 | 2 | 8 | 1 | 146 |
-| last720d | 2024-12-23 | 12 | 55 | 3 | 13 | 5 | 344 |
+| 30d | 2026-11-14 | 0 | 3 | 2 | 0 | 1 | 8 |
+| last60d | 2026-10-15 | 3 | 6 | 2 | 1 | 1 | 65 |
+| 90d | 2026-09-15 | 3 | 11 | 2 | 1 | 1 | 70 |
+| last180d | 2026-06-17 | 4 | 17 | 2 | 1 | 1 | 90 |
+| 360d | 2025-12-19 | 7 | 34 | 2 | 8 | 1 | 146 |
+| last720d | 2024-12-24 | 12 | 55 | 3 | 13 | 5 | 344 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ bfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:21:04Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:12:34Z._

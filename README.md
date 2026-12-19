@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 3 | 3 | 0 | 1 | 8 |
-| last60d | 2026-10-19 | 3 | 6 | 3 | 0 | 1 | 65 |
-| 90d | 2026-09-19 | 3 | 11 | 3 | 1 | 1 | 70 |
-| last180d | 2026-06-21 | 4 | 17 | 3 | 1 | 1 | 90 |
-| 360d | 2025-12-23 | 7 | 34 | 3 | 8 | 1 | 146 |
-| last720d | 2024-12-28 | 12 | 55 | 4 | 13 | 5 | 342 |
+| 30d | 2026-11-19 | 0 | 3 | 3 | 0 | 1 | 8 |
+| last60d | 2026-10-20 | 3 | 6 | 3 | 0 | 1 | 65 |
+| 90d | 2026-09-20 | 3 | 11 | 3 | 1 | 1 | 70 |
+| last180d | 2026-06-22 | 4 | 16 | 3 | 1 | 1 | 90 |
+| 360d | 2025-12-24 | 7 | 34 | 3 | 8 | 1 | 146 |
+| last720d | 2024-12-29 | 12 | 55 | 4 | 13 | 5 | 342 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [bfs-4.1.7.tar.gz](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz) | 304.5 KiB | `native/unknown` |
 | [bfs-4.1.7.tar.gz.sig](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz.sig) | 294 B | `other` |
+
+## Distribution status
+
+Reported by **127** distros on [repology.org](https://repology.org/project/bfs). **26** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.1.7` | ✅ latest |
+| Debian 14 | `4.1.7` | ✅ latest |
+| Debian 13 | `4.0.6` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.2` | ⚠️ outdated |
+| Arch | `4.1.7` | ✅ latest |
+| Homebrew | `4.1.7` | ✅ latest |
+| Fedora rawhide | `4.1.2` | ⚠️ outdated |
+| Nix unstable | `4.1.4` | ⚠️ outdated |
+| Void | `4.1.4` | ⚠️ outdated |
+| Alpine edge | `4.1.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.1.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for bfs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:16:47Z._

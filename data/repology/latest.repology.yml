@@ -1,142 +1,3 @@
-- repo: kali_rolling
-  subrepo: main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.1.7
-  origversion: 4.1.7-1
-  status: newest
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 2.2.1
-  origversion: 2.2.1-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.1.7
-  origversion: 4.1.7-1
-  status: newest
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 3.1.2
-  origversion: 3.1.2-1build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - universe/misc
-- repo: chimera
-  subrepo: user
-  srcname: bfs
-  binname: bfs-man
-  visiblename: bfs-man
-  version: 4.1.7
-  origversion: 4.1.7-r0
-  status: newest
-  summary: Breadth-first version of the UNIX find command (manual pages)
-  licenses:
-    - 0BSD
-- repo: chimera
-  subrepo: user
-  srcname: bfs
-  binname: bfs-zshcomp
-  visiblename: bfs-zshcomp
-  version: 4.1.7
-  origversion: 4.1.7-r0
-  status: newest
-  summary: Breadth-first version of the UNIX find command (zsh completions)
-  licenses:
-    - 0BSD
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 1.5.2
-  origversion: 1.5.2-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - universe/misc
 - repo: alpine_3_18
   subrepo: community
   srcname: bfs
@@ -806,6 +667,28 @@
   summary: Breadth-first version of the UNIX find command (fish completions)
   licenses:
     - 0BSD
+- repo: chimera
+  subrepo: user
+  srcname: bfs
+  binname: bfs-man
+  visiblename: bfs-man
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
+  summary: Breadth-first version of the UNIX find command (manual pages)
+  licenses:
+    - 0BSD
+- repo: chimera
+  subrepo: user
+  srcname: bfs
+  binname: bfs-zshcomp
+  visiblename: bfs-zshcomp
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
+  summary: Breadth-first version of the UNIX find command (zsh completions)
+  licenses:
+    - 0BSD
 - repo: debian_11
   subrepo: bullseye/main
   srcname: bfs
@@ -972,20 +855,13 @@
     - 0BSD
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: release
+- repo: homebrew
   srcname: bfs
-  binnames:
-    - bfs
   visiblename: bfs
-  version: 4.0.1
-  origversion: 4.0.1-1.fc41
-  status: legacy
-  summary: A breadth-first version of the UNIX find command
-  licenses:
-    - 0BSD
-  categories:
-    - Unspecified
+  version: 4.1.7
+  origversion: null
+  status: newest
+  summary: Breadth-first version of find
 - repo: fedora_41
   subrepo: updates
   srcname: bfs
@@ -1000,15 +876,15 @@
     - 0BSD
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_41
+  subrepo: release
   srcname: bfs
   binnames:
     - bfs
   visiblename: bfs
-  version: 4.0.7
-  origversion: 4.0.7-1.fc42
-  status: outdated
+  version: 4.0.1
+  origversion: 4.0.1-1.fc41
+  status: legacy
   summary: A breadth-first version of the UNIX find command
   licenses:
     - 0BSD
@@ -1023,6 +899,20 @@
   version: 4.0.4
   origversion: 4.0.4-2.fc42
   status: legacy
+  summary: A breadth-first version of the UNIX find command
+  licenses:
+    - 0BSD
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.7
+  origversion: 4.0.7-1.fc42
+  status: outdated
   summary: A breadth-first version of the UNIX find command
   licenses:
     - 0BSD
@@ -1043,20 +933,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.1.2
-  origversion: 4.1.2-1.fc44
-  status: outdated
-  summary: A breadth-first version of the UNIX find command
-  licenses:
-    - 0BSD
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: bfs
   binnames:
@@ -1065,6 +941,20 @@
   version: "4.1"
   origversion: 4.1-3.fc44
   status: legacy
+  summary: A breadth-first version of the UNIX find command
+  licenses:
+    - 0BSD
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.1.2
+  origversion: 4.1.2-1.fc44
+  status: outdated
   summary: A breadth-first version of the UNIX find command
   licenses:
     - 0BSD
@@ -1144,13 +1034,19 @@
   origversion: null
   status: outdated
   summary: Breadth-first search for your files
-- repo: homebrew
+- repo: kali_rolling
+  subrepo: main
   srcname: bfs
+  binnames:
+    - bfs
   visiblename: bfs
   version: 4.1.7
-  origversion: null
+  origversion: 4.1.7-1
   status: newest
-  summary: Breadth-first version of find
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: sys-apps/bfs
   visiblename: sys-apps/bfs
@@ -1177,19 +1073,6 @@
     - 0BSD
   categories:
     - sys-apps
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 2.3.1
-  origversion: 2.3.1-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - universe/misc
 - repo: liguros_stable
   srcname: sys-apps/bfs
   visiblename: sys-apps/bfs
@@ -1407,7 +1290,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: bfs
   binnames:
     - bfs
@@ -1420,7 +1303,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: bfs
   binnames:
     - bfs
@@ -1474,6 +1357,71 @@
   version: 4.1.7
   origversion: 4.1.7-1
   status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 2.2.1
+  origversion: 2.2.1-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.1.7
+  origversion: 4.1.7-1
+  status: newest
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
 - repo: slackbuilds
   srcname: system/bfs
   visiblename: system/bfs
@@ -1539,6 +1487,58 @@
     - lamby@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 1.5.2
+  origversion: 1.5.2-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 2.3.1
+  origversion: 2.3.1-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 3.1.2
+  origversion: 3.1.2-1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: bfs
@@ -1591,6 +1591,18 @@
     - lamby@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: bfs-git
+  binname: bfs-git
+  visiblename: bfs-git
+  version: 3.1.3.r107.37caa3d
+  origversion: 3.1.3.r107.37caa3d-1
+  status: rolling
+  summary: A breadth-first version of find.
+  maintainers:
+    - tavianator@aur
+  licenses:
+    - BSD
 - repo: void_x86_64
   subrepo: x86_64
   srcname: bfs

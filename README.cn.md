@@ -58,12 +58,12 @@ x install bfs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 3 | 0 | 1 | 2 |
-| last60d | 2026-10-28 | 3 | 4 | 3 | 0 | 1 | 60 |
-| 90d | 2026-09-28 | 3 | 9 | 3 | 1 | 1 | 68 |
-| last180d | 2026-06-30 | 3 | 15 | 3 | 1 | 1 | 82 |
-| 360d | 2026-01-01 | 7 | 34 | 3 | 8 | 1 | 146 |
-| last720d | 2025-01-06 | 12 | 55 | 4 | 13 | 5 | 342 |
+| 30d | 2026-11-28 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 2 | 4 | 3 | 0 | 1 | 43 |
+| 90d | 2026-09-29 | 3 | 9 | 3 | 1 | 1 | 68 |
+| last180d | 2026-07-01 | 3 | 15 | 3 | 1 | 1 | 81 |
+| 360d | 2026-01-02 | 7 | 34 | 3 | 7 | 1 | 146 |
+| last720d | 2025-01-07 | 12 | 55 | 4 | 13 | 5 | 342 |
 
 ## Release 资产
 
@@ -71,25 +71,6 @@ x install bfs
 |------|-----:|----------|
 | [bfs-4.1.7.tar.gz](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz) | 304.5 KiB | `native/unknown` |
 | [bfs-4.1.7.tar.gz.sig](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz.sig) | 294 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bfs) 上共有 **128** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**91** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.1.7` | ✅ latest |
-| Debian 14 | `4.1.7` | ✅ latest |
-| Debian 13 | `4.0.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.1.2` | ⚠️ outdated |
-| Arch | `4.1.7` | ✅ latest |
-| Homebrew | `4.1.7` | ✅ latest |
-| Fedora rawhide | `4.1.2` | ⚠️ outdated |
-| Nix unstable | `4.1.4` | ⚠️ outdated |
-| Void | `4.1.4` | ⚠️ outdated |
-| Alpine edge | `4.1.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.1.3` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -100,4 +81,4 @@ bfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:30:14Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:29:10Z._

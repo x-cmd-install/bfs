@@ -1,3 +1,54 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 2.2.1
+  origversion: 2.2.1-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - misc
+- repo: aosc
+  srcname: app-utils/bfs
+  binname: bfs
+  visiblename: bfs
+  version: "4.1"
+  origversion: null
+  status: outdated
+  summary: Breadth-first version of the UNIX find command
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: alpine_3_18
   subrepo: community
   srcname: bfs
@@ -523,9 +574,9 @@
   srcname: bfs
   binname: bfs
   visiblename: bfs
-  version: 4.1.5
-  origversion: 4.1.5-r0
-  status: outdated
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
   summary: Breadth-first variant of the UNIX find command
   maintainers:
     - wanghao03@loongson.cn
@@ -536,9 +587,9 @@
   srcname: bfs
   binname: bfs-bash-completion
   visiblename: bfs-bash-completion
-  version: 4.1.5
-  origversion: 4.1.5-r0
-  status: outdated
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
   summary: Bash completions for bfs
   maintainers:
     - wanghao03@loongson.cn
@@ -549,9 +600,9 @@
   srcname: bfs
   binname: bfs-doc
   visiblename: bfs-doc
-  version: 4.1.5
-  origversion: 4.1.5-r0
-  status: outdated
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
   summary: Breadth-first variant of the UNIX find command (documentation)
   maintainers:
     - wanghao03@loongson.cn
@@ -562,9 +613,9 @@
   srcname: bfs
   binname: bfs-fish-completion
   visiblename: bfs-fish-completion
-  version: 4.1.5
-  origversion: 4.1.5-r0
-  status: outdated
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
   summary: Fish completions for bfs
   maintainers:
     - wanghao03@loongson.cn
@@ -575,9 +626,9 @@
   srcname: bfs
   binname: bfs-zsh-completion
   visiblename: bfs-zsh-completion
-  version: 4.1.5
-  origversion: 4.1.5-r0
-  status: outdated
+  version: 4.1.7
+  origversion: 4.1.7-r0
+  status: newest
   summary: Zsh completions for bfs
   maintainers:
     - wanghao03@loongson.cn
@@ -599,18 +650,6 @@
     - 0BSD
   categories:
     - File tools
-- repo: aosc
-  srcname: app-utils/bfs
-  binname: bfs
-  visiblename: bfs
-  version: "4.1"
-  origversion: null
-  status: outdated
-  summary: Breadth-first version of the UNIX find command
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: arch
   subrepo: extra
   srcname: bfs
@@ -855,27 +894,6 @@
     - 0BSD
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: bfs
-  visiblename: bfs
-  version: 4.1.7
-  origversion: null
-  status: newest
-  summary: Breadth-first version of find
-- repo: fedora_41
-  subrepo: updates
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.4
-  origversion: 4.0.4-1.fc41
-  status: outdated
-  summary: A breadth-first version of the UNIX find command
-  licenses:
-    - 0BSD
-  categories:
-    - Unspecified
 - repo: fedora_41
   subrepo: release
   srcname: bfs
@@ -885,6 +903,20 @@
   version: 4.0.1
   origversion: 4.0.1-1.fc41
   status: legacy
+  summary: A breadth-first version of the UNIX find command
+  licenses:
+    - 0BSD
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: 4.0.4
+  origversion: 4.0.4-1.fc41
+  status: outdated
   summary: A breadth-first version of the UNIX find command
   licenses:
     - 0BSD
@@ -932,20 +964,19 @@
     - 0BSD
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
   srcname: bfs
   binnames:
     - bfs
   visiblename: bfs
-  version: "4.1"
-  origversion: 4.1-3.fc44
-  status: legacy
-  summary: A breadth-first version of the UNIX find command
-  licenses:
-    - 0BSD
+  version: 4.0.6
+  origversion: 4.0.6-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
   categories:
-    - Unspecified
+    - universe/misc
 - repo: fedora_44
   subrepo: updates
   srcname: bfs
@@ -955,6 +986,20 @@
   version: 4.1.2
   origversion: 4.1.2-1.fc44
   status: outdated
+  summary: A breadth-first version of the UNIX find command
+  licenses:
+    - 0BSD
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: bfs
+  binnames:
+    - bfs
+  visiblename: bfs
+  version: "4.1"
+  origversion: 4.1-3.fc44
+  status: legacy
   summary: A breadth-first version of the UNIX find command
   licenses:
     - 0BSD
@@ -1034,6 +1079,13 @@
   origversion: null
   status: outdated
   summary: Breadth-first search for your files
+- repo: homebrew
+  srcname: bfs
+  visiblename: bfs
+  version: 4.1.7
+  origversion: null
+  status: newest
+  summary: Breadth-first version of find
 - repo: kali_rolling
   subrepo: main
   srcname: bfs
@@ -1276,45 +1328,6 @@
     - 0BSD
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 2.2.1
-  origversion: 2.2.1-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: sysutils/bfs
   binname: bfs
@@ -1524,19 +1537,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: bfs
-  binnames:
-    - bfs
-  visiblename: bfs
-  version: 4.0.6
-  origversion: 4.0.6-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_25_10

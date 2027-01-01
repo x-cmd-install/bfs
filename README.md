@@ -14,13 +14,13 @@ x install bfs
 
 ## Code insight
 
-Total: **26,130** lines of code across **759** files in the top 5 languages.
+Total: **26,132** lines of code across **759** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 19,954 | 3,367 | 4,304 | 121 |
+| C | 19,974 | 3,369 | 4,307 | 121 |
 | Sh | 3,203 | 480 | 672 | 594 |
-| CHeader | 1,946 | 3,255 | 841 | 34 |
+| CHeader | 1,928 | 3,250 | 837 | 34 |
 | Makefile | 539 | 128 | 140 | 9 |
 | Bash | 221 | 46 | 20 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.1.7` (2026-11-11)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 1,291 · **Forks**: 48 · **Open issues**: 105 · **Contributors**: 25
+- **Stars**: 1,291 · **Forks**: 48 · **Open issues**: 106 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 103 · **Open PRs**: 6 · **Closed issues**: 95 · **Open issues**: 10 · **Commits**: 2373
+- **Releases**: 75 · **Merged PRs**: 107 · **Open PRs**: 2 · **Closed issues**: 95 · **Open issues**: 11 · **Commits**: 2386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 2 | 4 | 5 | 0 | 1 | 43 |
-| 90d | 2026-10-02 | 3 | 9 | 5 | 1 | 1 | 68 |
-| last180d | 2026-07-04 | 3 | 15 | 5 | 1 | 1 | 81 |
-| 360d | 2026-01-05 | 7 | 34 | 5 | 7 | 1 | 146 |
-| last720d | 2025-01-10 | 12 | 55 | 6 | 13 | 5 | 339 |
+| 30d | 2026-12-02 | 0 | 4 | 1 | 0 | 2 | 9 |
+| last60d | 2026-11-02 | 2 | 7 | 1 | 0 | 2 | 52 |
+| 90d | 2026-10-03 | 3 | 13 | 1 | 1 | 2 | 77 |
+| last180d | 2026-07-05 | 3 | 19 | 1 | 1 | 2 | 90 |
+| 360d | 2026-01-06 | 7 | 38 | 1 | 7 | 2 | 155 |
+| last720d | 2025-01-11 | 12 | 59 | 2 | 13 | 6 | 352 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [bfs-4.1.7.tar.gz](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz) | 304.5 KiB | `native/unknown` |
 | [bfs-4.1.7.tar.gz.sig](https://github.com/tavianator/bfs/releases/download/4.1.7/bfs-4.1.7.tar.gz.sig) | 294 B | `other` |
-
-## Distribution status
-
-Reported by **128** distros on [repology.org](https://repology.org/project/bfs). **31** are ✅ on the latest upstream release, **86** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.1.7` | ✅ latest |
-| Debian 14 | `4.1.7` | ✅ latest |
-| Debian 13 | `4.0.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.1.2` | ⚠️ outdated |
-| Arch | `4.1.7` | ✅ latest |
-| Homebrew | `4.1.7` | ✅ latest |
-| Fedora rawhide | `4.1.2` | ⚠️ outdated |
-| Nix unstable | `4.1.4` | ⚠️ outdated |
-| Void | `4.1.4` | ⚠️ outdated |
-| Alpine edge | `4.1.7` | ✅ latest |
-| openSUSE Tumbleweed | `4.1.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for bfs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:17:27Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:56Z._
